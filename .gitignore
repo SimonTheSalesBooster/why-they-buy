@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.memsearch/
+.DS_Store
+# your real calls never belong in a public repo
+calls/
+my-quotes.csv
